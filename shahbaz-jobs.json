@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-10T18:06:00+05:00",
+  "updated": "2026-12-11T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "sprouto-junior-mern-developer-2026",
+      "company": "Sprouto",
+      "title": "Junior MERN Stack Developer",
+      "location": "Lahore (DHA Phase 8)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "reema.ayub@sprouto.com",
+      "apply_url": "https://internpools.com/post/hiring-junior-mern-stack-developer-TzwnRd",
+      "verification": "verified-official",
+      "match_note": "Clear match: junior MERN role (MongoDB, Express.js, React, Node.js) for BS CS fresh graduate CGPA 3.59; employer verified via sprouto.com (same email domain). Packet ready 11 Dec 2026; email blocked because Gmail is not connected - send after reconnect with subject 'Junior MERN Stack Developer - Lahore'.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-11",
+      "source": "InternPools listing; sprouto.com verified 11 Dec 2026",
+      "notes": "No deadline stated in the ad."
+    },
     {
       "id": "nastp-assistant-manager-ai-fullstack-2026",
       "company": "NASTP",
