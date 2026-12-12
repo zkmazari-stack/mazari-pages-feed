@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-11T09:52:00+05:00",
+  "updated": "2026-12-12T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "mindravel-junior-web-developer-mern-2026",
+      "company": "Mindravel Interactive",
+      "title": "Junior Web Developer / MERN Stack Intern",
+      "location": "Lahore (DHA Phase 5)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "hr@mindravel.com",
+      "apply_url": "https://internhunt.eu/jobs/79975",
+      "verification": "verified-official",
+      "match_note": "Clear match: 0-6 months, fresh graduates encouraged; React/Node/Express/MongoDB, TypeScript/Next.js a plus; BS CS CGPA 3.59. Employer verified via mindravel.com (same email domain). Packet ready 12 Dec 2026; email blocked because Gmail is not connected - send CV + cover letter + GitHub link after reconnect.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-02",
+      "source": "InternHunt listing; mindravel.com verified 12 Dec 2026",
+      "notes": "No deadline stated in the ad."
+    },
     {
       "id": "sprouto-junior-mern-developer-2026",
       "company": "Sprouto",
