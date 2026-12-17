@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:55:00+05:00",
+  "updated": "2026-12-17T19:45:18+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
     {
@@ -14,8 +14,8 @@
       "apply_url": "https://www.recursolabs.com/life-at-recurso/careers",
       "verification": "verified-official",
       "match_note": "3-6 months MERN internship experience, MongoDB/Express/React/Node; BS CS CGPA 3.59, SkillNest internship Jul-Oct 2025. Employer verified via recursolabs.com 17 Dec 2026. Packet ready 17 Dec 2026; email blocked Gmail not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a28476eaaa0d6b9",
       "posted_date": "2026-12-14",
       "source": "Job lead shared 14 Dec 2026; recursolabs.com verified 17 Dec 2026",
       "notes": "Send CV + cover letter to laiba.rasheed@recursolabs.com after Gmail reconnect."
@@ -32,8 +32,8 @@
       "apply_url": "https://www.wamolabs.com/careers",
       "verification": "verified-official",
       "match_note": "Fresh graduates, MERN/Python foundation, 3 openings Lahore; BS CS CGPA 3.59, MongoDB/React/Node/Python. Packet ready 16 Dec 2026; email blocked Gmail not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a28476d7578384b",
       "posted_date": "",
       "source": "WAMO Labs official careers page; verified 16 Dec 2026",
       "notes": "Send CV + cover letter to hiring@wamolabs.com after Gmail reconnect."
@@ -104,8 +104,8 @@
       "apply_url": "https://www.linkedin.com/posts/techclan_hiring-hiring-reactjs-activity-7531366505805000705-6NVZ",
       "verification": "verified-official",
       "match_note": "Fresh graduates, React JS paid internship; BS CS CGPA 3.59. Employer verified via Clutch/PUCIT. Packet ready 14 Dec 2026; email blocked Gmail not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a28476c03887d7d",
       "posted_date": "",
       "source": "LinkedIn company post; verified 14 Dec 2026",
       "notes": "Position in subject line."
@@ -122,8 +122,8 @@
       "apply_url": "https://www.getpakjob.com/jobs/view/junior-full-stack-developer-9",
       "verification": "verified-official",
       "match_note": "6 months-1 year, internships/projects count; React/Node; BS CS CGPA 3.59. Employer verified via transdata.biz, email same domain. Packet ready 14 Dec 2026; email blocked Gmail not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a284769ab183e7c",
       "posted_date": "2026-11-25",
       "source": "LinkedIn share + GetPakJob; transdata.biz verified 14 Dec 2026",
       "notes": "No deadline stated."
@@ -140,8 +140,8 @@
       "apply_url": "https://www.linkedin.com/company/celestials-tech",
       "verification": "verified-official",
       "match_note": "Clear match: 6 months to 1 year, freshers welcome, MERN stack; BS CS CGPA 3.59. Employer verified via celestialstech.com. Packet ready 13 Dec 2026; email blocked because Gmail is not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a28476818306a0e",
       "posted_date": "",
       "source": "LinkedIn company post; celestialstech.com verified 13 Dec 2026",
       "notes": "No deadline stated."
@@ -158,8 +158,8 @@
       "apply_url": "https://www.hrpostingpartner.com/classified-jobs/multiple-positions-2833",
       "verification": "verified-official",
       "match_note": "Clear match: fresh graduates to 6 months, basic MERN; BS CS CGPA 3.59. Employer verified via techtimize.co. Packet ready 13 Dec 2026; email blocked because Gmail is not connected.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a284766724c8ac8",
       "posted_date": "2026-12-07",
       "source": "HR Posting Partner / LinkedIn; techtimize.co verified 13 Dec 2026",
       "notes": "Mention position in subject line."
@@ -176,8 +176,8 @@
       "apply_url": "https://internhunt.eu/jobs/79975",
       "verification": "verified-official",
       "match_note": "Clear match: 0-6 months, fresh graduates encouraged; React/Node/Express/MongoDB, TypeScript/Next.js a plus; BS CS CGPA 3.59. Employer verified via mindravel.com (same email domain). Packet ready 12 Dec 2026; email blocked because Gmail is not connected - send CV + cover letter + GitHub link after reconnect.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a284764b2cac6a0",
       "posted_date": "2026-12-02",
       "source": "InternHunt listing; mindravel.com verified 12 Dec 2026",
       "notes": "No deadline stated in the ad."
@@ -194,8 +194,8 @@
       "apply_url": "https://internpools.com/post/hiring-junior-mern-stack-developer-TzwnRd",
       "verification": "verified-official",
       "match_note": "Clear match: junior MERN role (MongoDB, Express.js, React, Node.js) for BS CS fresh graduate CGPA 3.59; employer verified via sprouto.com (same email domain). Packet ready 11 Dec 2026; email blocked because Gmail is not connected - send after reconnect with subject 'Junior MERN Stack Developer - Lahore'.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a28466c96b7672d",
       "posted_date": "2026-12-11",
       "source": "InternPools listing; sprouto.com verified 11 Dec 2026",
       "notes": "No deadline stated in the ad."
