@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-16T10:10:00+05:00",
+  "updated": "2026-12-17T09:55:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "recurso-labs-mern-stack-developer-2026",
+      "company": "Recurso Labs",
+      "title": "MERN Stack Developer",
+      "location": "OPF Society, Lahore (on-site)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "laiba.rasheed@recursolabs.com",
+      "apply_url": "https://www.recursolabs.com/life-at-recurso/careers",
+      "verification": "verified-official",
+      "match_note": "3-6 months MERN internship experience, MongoDB/Express/React/Node; BS CS CGPA 3.59, SkillNest internship Jul-Oct 2025. Employer verified via recursolabs.com 17 Dec 2026. Packet ready 17 Dec 2026; email blocked Gmail not connected.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-14",
+      "source": "Job lead shared 14 Dec 2026; recursolabs.com verified 17 Dec 2026",
+      "notes": "Send CV + cover letter to laiba.rasheed@recursolabs.com after Gmail reconnect."
+    },
     {
       "id": "wamo-labs-fresh-graduates-mern-2026",
       "company": "WAMO Labs",
