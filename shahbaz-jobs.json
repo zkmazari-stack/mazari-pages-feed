@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-17T19:45:18+05:00",
+  "updated": "2026-12-18T09:54:44+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "ilmversity-nodejs-developer-2026",
+      "company": "Ilmversity by Da1ilmverse",
+      "title": "Node.js Developer – Backend, AI Integration & Chatbot Development",
+      "location": "Remote (Hybrid/On-site Johar Town, Lahore)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "hr@ilmversity.ai",
+      "apply_url": "https://ilmversity.com/",
+      "verification": "verified-official",
+      "match_note": "Fresh graduate to 1 year, Node.js backend/AI/chatbot; BS CS CGPA 3.59, Doctor AI Chatbot project. Employer verified via ilmversity.com 18 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a2877fe275cd454",
+      "posted_date": "2026-12-15",
+      "source": "LinkedIn post 15 Dec 2026; ilmversity.com verified 18 Dec 2026",
+      "notes": "Transcript requested for fresh graduates - can provide on request."
+    },
+    {
+      "id": "visionerds-associate-software-engineer-2026",
+      "company": "Visionerds",
+      "title": "Associate Software Engineer (ASE)",
+      "location": "Johar Town, Lahore",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "arooba.mazhar@visionerds.com",
+      "apply_url": "https://visionerds.com/",
+      "verification": "verified-official",
+      "match_note": "Fresh graduates CS/SE/IT, AI/Data preferred FYP; BS CS CGPA 3.59, NextGen LMS FYP, Doctor AI Chatbot. Employer verified via official LinkedIn company page + visionerds.com 18 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a28780025420160",
+      "posted_date": "2026-12-01",
+      "source": "Visionerds official LinkedIn ASE post 1 Dec 2026",
+      "notes": "EST time zone role."
+    },
     {
       "id": "recurso-labs-mern-stack-developer-2026",
       "company": "Recurso Labs",
@@ -176,11 +212,11 @@
       "apply_url": "https://internhunt.eu/jobs/79975",
       "verification": "verified-official",
       "match_note": "Clear match: 0-6 months, fresh graduates encouraged; React/Node/Express/MongoDB, TypeScript/Next.js a plus; BS CS CGPA 3.59. Employer verified via mindravel.com (same email domain). Packet ready 12 Dec 2026; email blocked because Gmail is not connected - send CV + cover letter + GitHub link after reconnect.",
-      "status": "applied-email",
+      "status": "pending",
       "tracking_ref": "1a284764b2cac6a0",
       "posted_date": "2026-12-02",
       "source": "InternHunt listing; mindravel.com verified 12 Dec 2026",
-      "notes": "No deadline stated in the ad."
+      "notes": "Email BOUNCED 17 Dec 2026 - address does not exist, application never reached employer. Needs corrected verified address/route; do not re-send to same address."
     },
     {
       "id": "sprouto-junior-mern-developer-2026",
@@ -194,11 +230,11 @@
       "apply_url": "https://internpools.com/post/hiring-junior-mern-stack-developer-TzwnRd",
       "verification": "verified-official",
       "match_note": "Clear match: junior MERN role (MongoDB, Express.js, React, Node.js) for BS CS fresh graduate CGPA 3.59; employer verified via sprouto.com (same email domain). Packet ready 11 Dec 2026; email blocked because Gmail is not connected - send after reconnect with subject 'Junior MERN Stack Developer - Lahore'.",
-      "status": "applied-email",
+      "status": "pending",
       "tracking_ref": "1a28466c96b7672d",
       "posted_date": "2026-12-11",
       "source": "InternPools listing; sprouto.com verified 11 Dec 2026",
-      "notes": "No deadline stated in the ad."
+      "notes": "Email BOUNCED 17 Dec 2026 - address does not exist, application never reached employer. Needs corrected verified address/route; do not re-send to same address."
     },
     {
       "id": "nastp-assistant-manager-ai-fullstack-2026",
