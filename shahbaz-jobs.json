@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-21T09:52:00+05:00",
+  "updated": "2026-12-22T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "hsj-solutions-full-stack-developer-mern-2026",
+      "company": "HSJ Solutions",
+      "title": "Full Stack Developer (MERN Stack)",
+      "location": "Johar Town, Lahore (on-site)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "info@hsjsolutions.com",
+      "apply_url": "https://pintern.net/job/full-stack-developer-mern-hsj-solutions-lahore-2026/",
+      "verification": "verified-official",
+      "match_note": "Min 6 months, fresh graduates with 6+ months hands-on; MERN stack; BS CS CGPA 3.59, SkillNest internship. Employer verified via LinkedIn company page + hsjsolutions.com 22 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a29c195903e6d78",
+      "posted_date": "2026-12-21",
+      "source": "Pintern listing 21 Dec 2026; LinkedIn company page verified",
+      "notes": "Emailed 22 Dec 2026 with CV + cover letter, subject 'Application for Full Stack Developer'."
+    },
     {
       "id": "digital-communication-department-data-center-technician-2026",
       "company": "Digital Communication Department, Ministry of Information and Broadcasting",
@@ -320,11 +338,11 @@
       "apply_url": "https://www.hrpostingpartner.com/classified-jobs/multiple-positions-2833",
       "verification": "verified-official",
       "match_note": "Clear match: fresh graduates to 6 months, basic MERN; BS CS CGPA 3.59. Employer verified via techtimize.co. Packet ready 13 Dec 2026; email blocked because Gmail is not connected.",
-      "status": "applied-email",
+      "status": "closed",
       "tracking_ref": "1a284766724c8ac8",
       "posted_date": "2026-12-07",
       "source": "HR Posting Partner / LinkedIn; techtimize.co verified 13 Dec 2026",
-      "notes": "Mention position in subject line."
+      "notes": "Mention position in subject line. Deadline 21 Dec 2026 passed; closed 22 Dec 2026."
     },
     {
       "id": "mindravel-junior-web-developer-mern-2026",
