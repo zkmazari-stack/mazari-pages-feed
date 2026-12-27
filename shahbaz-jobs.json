@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-26T09:52:00+05:00",
+  "updated": "2026-12-27T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "sysstacks-software-engineer-full-stack-2026",
+      "company": "Sysstacks",
+      "title": "Software Engineer (Full-Stack & Salesforce)",
+      "location": "Lahore (Faisal Town)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "hr@sysstacks.com",
+      "apply_url": "https://www.linkedin.com/company/sysstacks",
+      "verification": "verified-official",
+      "match_note": "0-2 years full-stack; BS CS CGPA 3.59, React/Next.js/TypeScript/Node.js/MongoDB/Python/Java/C#. Salesforce not claimed. Employer verified via sysstacks.com + official LinkedIn 27 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a2b5da435f1d9ba",
+      "posted_date": "2026-11-27",
+      "source": "LinkedIn hiring posts; sysstacks.com verified",
+      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check pending."
+    },
+    {
+      "id": "adept-tech-solutions-junior-devops-engineer-2026",
+      "company": "Adept Tech Solutions",
+      "title": "Junior DevOps Engineer",
+      "location": "Islamabad (onsite)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "careers@adept-techsolutions.com",
+      "apply_url": "https://www.linkedin.com/company/adept-techsolutions",
+      "verification": "verified-official",
+      "match_note": "0-2 years, fresh graduates welcome, BS CS; CGPA 3.59, Python/TypeScript/Node.js. DevOps tooling not claimed - borderline. Employer verified via adept-techsolutions.com + official LinkedIn 27 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a2b5da8030da05c",
+      "posted_date": "2026-12-11",
+      "source": "Company LinkedIn post via Air University Placement Office 11 Dec 2026",
+      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check pending."
+    },
     {
       "id": "aiotac-junior-software-engineer-2026",
       "company": "AIOTAC",
@@ -277,11 +313,11 @@
       "apply_url": "https://www.linkedin.com/company/navigator-hrm",
       "verification": "unverified-aggregator",
       "match_note": "Fresh graduates, strong coding fundamentals; BS CS CGPA 3.59. Recruitment firm - actual employer/location undisclosed, held for user decision 20 Dec 2026. Packet ready.",
-      "status": "pending",
-      "tracking_ref": "",
+      "status": "applied-email",
+      "tracking_ref": "1a2b221766c13eba",
       "posted_date": "2026-12-05",
       "source": "Navigator HR official LinkedIn post 5 Dec 2026",
-      "notes": "Do not auto-email until user approves (actual employer undisclosed). Subject: Software Engineer."
+      "notes": "Emailed 26 Dec 2026 on user order; no bounce found 27 Dec check."
     },
     {
       "id": "phenologix-full-stack-developer-intern-2026",
@@ -525,15 +561,15 @@
       "salary": "",
       "deadline": "",
       "apply_route": "email",
-      "apply_email": "hr@mindravel.com",
+      "apply_email": "hello@mindravel.com",
       "apply_url": "https://internhunt.eu/jobs/79975",
       "verification": "verified-official",
       "match_note": "Clear match: 0-6 months, fresh graduates encouraged; React/Node/Express/MongoDB, TypeScript/Next.js a plus; BS CS CGPA 3.59. Employer verified via mindravel.com (same email domain). Packet ready 12 Dec 2026; email blocked because Gmail is not connected - send CV + cover letter + GitHub link after reconnect.",
-      "status": "pending",
-      "tracking_ref": "1a284764b2cac6a0",
+      "status": "applied-email",
+      "tracking_ref": "1a2b2215d5006ff0",
       "posted_date": "2026-12-02",
       "source": "InternHunt listing; mindravel.com verified 12 Dec 2026",
-      "notes": "Email BOUNCED 17 Dec 2026 - address does not exist, application never reached employer. Needs corrected verified address/route; do not re-send to same address."
+      "notes": "Resent 26 Dec 2026 to corrected verified hello@mindravel.com on user order; no bounce found 27 Dec check. Old bounced address never reuse."
     },
     {
       "id": "sprouto-junior-mern-developer-2026",
@@ -543,15 +579,15 @@
       "salary": "",
       "deadline": "",
       "apply_route": "email",
-      "apply_email": "reema.ayub@sprouto.com",
+      "apply_email": "hello@sprouto.com",
       "apply_url": "https://internpools.com/post/hiring-junior-mern-stack-developer-TzwnRd",
       "verification": "verified-official",
       "match_note": "Clear match: junior MERN role (MongoDB, Express.js, React, Node.js) for BS CS fresh graduate CGPA 3.59; employer verified via sprouto.com (same email domain). Packet ready 11 Dec 2026; email blocked because Gmail is not connected - send after reconnect with subject 'Junior MERN Stack Developer - Lahore'.",
-      "status": "pending",
-      "tracking_ref": "1a28466c96b7672d",
+      "status": "applied-email",
+      "tracking_ref": "1a2b2213ae8027d2",
       "posted_date": "2026-12-11",
       "source": "InternPools listing; sprouto.com verified 11 Dec 2026",
-      "notes": "Email BOUNCED 17 Dec 2026 - address does not exist, application never reached employer. Needs corrected verified address/route; do not re-send to same address."
+      "notes": "Resent 26 Dec 2026 to corrected verified hello@sprouto.com on user order; no bounce found 27 Dec check. Old bounced address never reuse."
     },
     {
       "id": "nastp-assistant-manager-ai-fullstack-2026",
