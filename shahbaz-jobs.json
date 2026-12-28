@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-27T09:52:00+05:00",
+  "updated": "2026-12-28T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "code-ninety-ai-intern-2026",
+      "company": "Code Ninety",
+      "title": "AI Intern",
+      "location": "Islamabad (onsite)",
+      "salary": "PKR 50,000/month stipend",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "hr@codeninety.com",
+      "apply_url": "https://www.linkedin.com/company/code-ninety",
+      "verification": "verified-official",
+      "match_note": "Recent graduates, min CGPA 3.2; BS CS CGPA 3.59, Python, Doctor AI Chatbot, SketchSpace AI backend. Employer verified via codeninety.com + official LinkedIn 28 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a2bb00afa069c58",
+      "posted_date": "",
+      "source": "Official LinkedIn company post; codeninety.com verified",
+      "notes": "Emailed 28 Dec 2026 with CV + cover letter; bounce check pending."
+    },
+    {
+      "id": "khodexa-junior-dotnet-developer-2026",
+      "company": "Khodexa",
+      "title": "Junior .NET Developer",
+      "location": "E-11, Islamabad (onsite)",
+      "salary": "",
+      "deadline": "2027-01-15",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://pintern.net/job/junior-net-developer-full-time-at-khodexa-islamabad-2026/",
+      "verification": "unverified-aggregator",
+      "match_note": "Recent graduate/6-12mo C#; C# verified, ASP.NET Core not claimed. Domain registered 16 Dec 2026 vs founded-2018 claim - employer unverified, not filed.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-27",
+      "source": "Pintern 27 Dec 2026 citing LinkedIn",
+      "notes": "Do not file until employer verified / user approves."
+    },
+    {
+      "id": "etaps-technical-support-engineer-2026",
+      "company": "eTaps",
+      "title": "Technical Support Engineer (Fresh Graduate)",
+      "location": "Lahore (onsite)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://pintern.net/job/technical-support-engineer-fresh-graduate-at-etaps-lahore-2026/",
+      "verification": "unverified-aggregator",
+      "match_note": "Fresh CS/IT/SE but support role, not development match; aggregator-only evidence.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-27",
+      "source": "Pintern 27 Dec 2026; Rozee route",
+      "notes": "Shahbaz may apply on Rozee himself if he wishes."
+    },
     {
       "id": "sysstacks-software-engineer-full-stack-2026",
       "company": "Sysstacks",
@@ -18,7 +72,7 @@
       "tracking_ref": "1a2b5da435f1d9ba",
       "posted_date": "2026-11-27",
       "source": "LinkedIn hiring posts; sysstacks.com verified",
-      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check pending."
+      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check passed 28 Dec 2026 (no mailer-daemon)."
     },
     {
       "id": "adept-tech-solutions-junior-devops-engineer-2026",
@@ -36,7 +90,7 @@
       "tracking_ref": "1a2b5da8030da05c",
       "posted_date": "2026-12-11",
       "source": "Company LinkedIn post via Air University Placement Office 11 Dec 2026",
-      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check pending."
+      "notes": "Emailed 27 Dec 2026 with CV + cover letter; bounce check passed 28 Dec 2026 (no mailer-daemon)."
     },
     {
       "id": "aiotac-junior-software-engineer-2026",
@@ -235,7 +289,7 @@
       "title": "Data Center Technician (IT) PPS-05",
       "location": "Islamabad / Lahore",
       "salary": "",
-      "deadline": "2027-01-01",
+      "deadline": "2026-12-31",
       "apply_route": "portal",
       "apply_email": "",
       "apply_url": "https://www.nts.org.pk",
@@ -245,7 +299,7 @@
       "tracking_ref": "",
       "posted_date": "2026-12-18",
       "source": "Newspaper ad PID(I)5461/26 via NTS",
-      "notes": "Shahbaz must sign in/create NTS account himself, download fee challan; fee paid by user; final submit by candidate. Safe deadline 1 Jan 2027 (sources differ)."
+      "notes": "Shahbaz must sign in/create NTS account himself and pay fee challan himself; official NTS last date 31 Dec 2026."
     },
     {
       "id": "devbox-software-engineer-fresh-2026",
