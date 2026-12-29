@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-28T09:52:00+05:00",
+  "updated": "2026-12-29T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "falconry-solutions-junior-software-developer-2026",
+      "company": "Falconry Solutions",
+      "title": "Junior Software Developer",
+      "location": "Islamabad",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "jwilliams@falconry.solutions",
+      "apply_url": "https://falconry.solutions/",
+      "verification": "verified-official",
+      "match_note": "9-12 months frontend/backend/full-stack (borderline); BS CS CGPA 3.59, React/TypeScript/Node.js/C#. Employer verified via falconry.solutions + official LinkedIn 29 Dec 2026.",
+      "status": "applied-email",
+      "tracking_ref": "1a2c025b09261079",
+      "posted_date": "2026-12-02",
+      "source": "Pakistan Career Fair LinkedIn post; falconry.solutions verified",
+      "notes": "Emailed 29 Dec 2026 with CV + cover letter; bounce check pending."
+    },
+    {
+      "id": "agentic-global-systems-associate-software-engineer-2026",
+      "company": "Agentic Global Systems",
+      "title": "Associate Software Engineer",
+      "location": "DHA Phase 8, Lahore (onsite, 5 PM-2 AM PKT)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://lnkd.in/dx-uKNKd",
+      "verification": "verified-official",
+      "match_note": "1-2 years or equivalent internships/projects (borderline); BS CS CGPA 3.59, React/TypeScript/Python/Node.js. Employer verified via agenticsysltd.com + LinkedIn hiring posts 29 Dec 2026.",
+      "status": "needs-signin",
+      "tracking_ref": "",
+      "posted_date": "2026-12-08",
+      "source": "LinkedIn hiring posts; agenticsysltd.com verified",
+      "notes": "Shahbaz opens Google Form himself, uploads CV+cover letter, final Submit himself."
+    },
+    {
+      "id": "heptacodes-associate-software-engineer-2026",
+      "company": "Heptacodes",
+      "title": "Associate Software Engineer",
+      "location": "Islamabad (onsite)",
+      "salary": "Up to PKR 160,000/month (per listing)",
+      "deadline": "",
+      "apply_route": "email",
+      "apply_email": "",
+      "apply_url": "https://pintern.net/job/associate-software-engineer-job-in-islamabad-2026-heptacodes/",
+      "verification": "unverified-aggregator",
+      "match_note": "Recent CS graduates 6-12 months; BS CS CGPA 3.59, Python/TypeScript. No official site/LinkedIn found 29 Dec 2026 - employer unverified, apply email masked, not filed.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-29",
+      "source": "Pintern 29 Dec 2026 (aggregator only)",
+      "notes": "Do not file until employer verified / user approves."
+    },
     {
       "id": "code-ninety-ai-intern-2026",
       "company": "Code Ninety",
@@ -18,7 +72,7 @@
       "tracking_ref": "1a2bb00afa069c58",
       "posted_date": "",
       "source": "Official LinkedIn company post; codeninety.com verified",
-      "notes": "Emailed 28 Dec 2026 with CV + cover letter; bounce check pending."
+      "notes": "Emailed 28 Dec 2026 with CV + cover letter; bounce check passed 29 Dec 2026 (no mailer-daemon)."
     },
     {
       "id": "khodexa-junior-dotnet-developer-2026",
