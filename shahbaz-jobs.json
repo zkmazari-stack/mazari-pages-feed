@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-30T09:52:00+05:00",
+  "updated": "2026-12-31T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "remington-pharma-junior-ai-engineer-2026",
+      "company": "Remington Pharma",
+      "title": "Junior AI Engineer",
+      "location": "Lahore",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://jobs.taraki.co/jobs/junior-ai-engineer-remington-pharma",
+      "verification": "verified-official",
+      "match_note": "0-1 year incl internships/projects, Python/TypeScript, LLM APIs; BS CS CGPA 3.59, Doctor AI Chatbot. Employer verified via official LinkedIn (remingtonpharma.com, Lahore) + Taraki/Hired listings 31 Dec 2026.",
+      "status": "needs-signin",
+      "tracking_ref": "",
+      "posted_date": "2026-12-30",
+      "source": "Taraki/Hired 30 Dec 2026; official LinkedIn verified",
+      "notes": "Shahbaz signs in on Taraki himself, uploads CV+cover letter, final Submit himself. Packet ready."
+    },
+    {
+      "id": "hostiffy-junior-ai-website-developer-2026",
+      "company": "Hostiffy",
+      "title": "Junior AI Website Developer",
+      "location": "Lahore (onsite)",
+      "salary": "",
+      "deadline": "2027-01-28",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://pintern.net/job/junior-ai-website-developer-in-lahore-2026-hostiffy/",
+      "verification": "unverified-aggregator",
+      "match_note": "At least 1 year web development (borderline); BS CS CGPA 3.59, React/Next.js/TypeScript. No official site/LinkedIn found 31 Dec 2026 - employer unverified, not filed.",
+      "status": "pending",
+      "tracking_ref": "",
+      "posted_date": "2026-12-28",
+      "source": "Rozee 28 Dec 2026; Pintern 30 Dec 2026 (aggregator only)",
+      "notes": "Do not file until employer verified / user approves."
+    },
     {
       "id": "vannguard-ai-junior-ai-engineer-2026",
       "company": "VannGuard AI",
@@ -18,7 +54,7 @@
       "tracking_ref": "1a2c54d93f6cc9b0",
       "posted_date": "",
       "source": "LinkedIn hiring post early Dec 2026",
-      "notes": "Emailed 30 Dec 2026 with CV; bounce check pending."
+      "notes": "Emailed 30 Dec 2026 with CV; bounce check passed 31 Dec 2026 (no mailer-daemon)."
     },
     {
       "id": "kcloudai-ai-ml-engineer-2026",
