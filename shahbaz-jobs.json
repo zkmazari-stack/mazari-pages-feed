@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-31T09:52:00+05:00",
+  "updated": "2027-01-01T09:52:00+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
+    {
+      "id": "contour-software-trainee-software-developer-r56063-2026",
+      "company": "Contour Software",
+      "title": "Trainee Software Developer",
+      "location": "Lahore / Karachi / Islamabad (onsite)",
+      "salary": "",
+      "deadline": "",
+      "apply_route": "portal",
+      "apply_email": "",
+      "apply_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/ContourSoftware-Careers/job/PER---Karachi-PK/Trainee-Software-Developer_R56063",
+      "verification": "verified-official",
+      "match_note": "Recent BS CS/SE graduate, OOP/REST, C#/Java/JavaScript projects, shift 12pm-9pm or 1pm-10pm; BS CS CGPA 3.59. Official Workday listing R56063 verified 1 Jan 2027.",
+      "status": "needs-signin",
+      "tracking_ref": "",
+      "posted_date": "2026-12-23",
+      "source": "Official Workday careers R56063; LinkedIn same role",
+      "notes": "Shahbaz signs in on Workday himself, uploads CV+cover letter, final Submit himself. Packet ready. No official closing date printed."
+    },
     {
       "id": "remington-pharma-junior-ai-engineer-2026",
       "company": "Remington Pharma",
@@ -457,11 +475,11 @@
       "apply_url": "https://www.nts.org.pk",
       "verification": "verified-official",
       "match_note": "BS CS eligible, age 18-35; preferably 3y data center experience not on record (borderline). Ad PID(I)5461/26 18 Dec 2026.",
-      "status": "needs-signin",
+      "status": "closed",
       "tracking_ref": "",
       "posted_date": "2026-12-18",
       "source": "Newspaper ad PID(I)5461/26 via NTS",
-      "notes": "Shahbaz must sign in/create NTS account himself and pay fee challan himself; official NTS last date 31 Dec 2026."
+      "notes": "Shahbaz must sign in/create NTS account himself and pay fee challan himself; official NTS last date 31 Dec 2026. Deadline 31 Dec 2026 passed; closed 1 Jan 2027. Filing unconfirmed."
     },
     {
       "id": "devbox-software-engineer-fresh-2026",
