@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:52:00+05:00",
+  "updated": "2027-01-02T10:54:04+05:00",
   "candidate": "Shahbaz Ahmad Mazari",
   "jobs": [
     {
@@ -45,16 +45,16 @@
       "location": "DHA Phase 5, Lahore (onsite)",
       "salary": "",
       "deadline": "",
-      "apply_route": "portal",
-      "apply_email": "",
+      "apply_route": "email",
+      "apply_email": "taimoor@devbazar.com",
       "apply_url": "https://www.itjobsinpakistan.com/jobs/view/ai-forward-engineer-intern",
-      "verification": "unverified-aggregator",
-      "match_note": "Fresh to 1yr, BS CS, Python/JavaScript, AI agents; clear match on criteria but role found aggregator-only 1 Jan 2027, no official post.",
-      "status": "pending",
-      "tracking_ref": "",
+      "verification": "verified-record",
+      "match_note": "Fresh to 1yr, BS CS, Python/JavaScript, AI agents; clear match. Role aggregator-only 1 Jan 2027; user explicitly approved filing 2 Jan 2027. Hiring email taimoor@devbazar.com verified from DevBazar official LinkedIn hiring posts.",
+      "status": "applied-email",
+      "tracking_ref": "1a2d4f6426cc210e",
       "posted_date": "2027-01-01",
       "source": "ITJobsInPakistan aggregator",
-      "notes": "Do not file until official post found or user approves."
+      "notes": "Email application sent 2 Jan 2027 to taimoor@devbazar.com with CV attached, per user approval. Bounce check pending."
     },
     {
       "id": "contour-software-trainee-software-developer-r56063-2026",
